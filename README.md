@@ -10,6 +10,7 @@ A 120-day practice log for data structures and algorithms. I started at 65 solve
 | Queue | [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | [C++](Queue/933_Number_of_Recent_Calls.cpp) |
 | Strings | [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | [C++](Strings/49_Group_Anagrams.cpp) |
 | Binary search | [1760. Minimum Limit of Balls in a Bag](https://leetcode.com/problems/minimum-limit-of-balls-in-a-bag/) | [C++](BinarySearch/1760_Minimum_Limit_Of_Balls_In_A_Bag.cpp) · [Java](BinarySearch/MinimumLimitOfBallsInABag.java) |
+| Sliding window | [1493. Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | [Java](SlidingWindow/LongestSubarrayOfOnesAfterDeletingOneElement.java) |
 
 ## Run problem 1760 locally
 
